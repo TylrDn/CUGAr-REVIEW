@@ -1,0 +1,439 @@
+.
+├── .coveragerc
+├── .cra
+│   └── .fileignore
+├── .dockerignore
+├── .editorconfig
+├── .env.example
+├── .env.mcp
+├── .gitattributes
+├── .github
+│   ├── .guardrails-inherit
+│   ├── ISSUE_TEMPLATE
+│   │   ├── bug_report.yml
+│   │   ├── config.yml
+│   │   ├── documentation-request.yml
+│   │   ├── feature_request.yml
+│   │   └── use_case.yml
+│   ├── ISSUE_TEMPLATE.md
+│   ├── PULL_REQUEST_TEMPLATE
+│   │   ├── bugfix.md
+│   │   ├── chore.md
+│   │   ├── docs.md
+│   │   └── feature.md
+│   ├── PULL_REQUEST_TEMPLATE.md
+│   └── workflows
+│       ├── ci.yml
+│       ├── guardrails.yml
+│       ├── lint.yml
+│       ├── release.yml
+│       ├── secret-scan.yml
+│       ├── stability-tests.yml
+│       └── tests.yml
+├── .gitignore
+├── .pre-commit-config.yaml
+├── .python-version
+├── .run
+│   ├── API Registry Appworld.run.xml
+│   ├── API Registry Demo.run.xml
+│   ├── App World Eval.run.xml
+│   └── Cuga Demo.run.xml
+├── .secrets.baseline
+├── .vscode
+│   ├── launch.json
+│   └── settings.json
+├── .whitesource
+├── AGENTS.md
+├── ARCHITECTURE.md
+├── CHANGELOG.md
+├── CLEANUP_EXECUTION.md
+├── CLEANUP_PLAN.md
+├── CODE_OF_CONDUCT.md
+├── CONTRIBUTING.md
+├── DETERMINISTIC_ROUTING_PLANNING_SUMMARY.md
+├── DOCUMENTATION.md
+├── Dockerfile
+├── E2E_TEST_STATUS.md
+├── EVALUATION.md
+├── HARDENING_SUMMARY.md
+├── IMPLEMENTATION_CHECKLIST.md
+├── LICENSE
+├── MIGRATION.md
+├── Makefile
+├── NEXT.md
+├── PATCH_SUMMARY.txt
+├── PRODUCTION_READINESS.md
+├── PROTOCOL_INTEGRATION_STATUS.md
+├── QUICK_START.md
+├── README.md
+├── READYOU.md
+├── ROADMAP.md
+├── SECURITY.md
+├── SECURITY_HARDENING_SUMMARY.md
+├── SESSION_SUMMARY_2026-01-03.md
+├── TASK_10_COMPLETION.md
+├── TASK_5_COMPLETION.md
+├── TASK_6_COMPLETION.md
+├── TASK_7_COMPLETION.md
+├── TASK_9_COMPLETION.md
+├── TASK_9_STATUS.md
+├── TESTING.md
+├── TODO.md
+├── USAGE.md
+├── V1_0_0_SHIP_STATUS.md
+├── V1_0_0_TEST_VALIDATION_COMPLETE.md
+├── V1_1_0_COMPLETION_SUMMARY.md
+├── VERSION.txt
+├── __init__.py
+├── agents
+│   ├── README.md
+│   └── __init__.py
+├── build
+│   └── gen_tiers_table.py
+├── config
+│   ├── .guardrails-inherit
+│   ├── registry.yaml
+│   └── server_fragments
+│       └── local.yaml
+├── configs
+│   ├── README.md
+│   ├── agent.demo.yaml
+│   ├── deploy
+│   │   └── fastapi.yaml
+│   ├── memory.yaml
+│   ├── observability.yaml
+│   └── rag.yaml
+├── configurations
+│   ├── .guardrails-inherit
+│   ├── _shared
+│   │   ├── crypto_wallet.yaml
+│   │   ├── extract_article.yaml
+│   │   ├── moon_agents.yaml
+│   │   ├── scrape_tweets.yaml
+│   │   └── vault_tools.yaml
+│   ├── policies
+│   │   ├── default.yaml
+│   │   ├── governance_capabilities.yaml
+│   │   ├── restricted_template.yaml
+│   │   └── tenant_capabilities.yaml
+│   └── profiles
+│       └── demo_power.toml
+├── constraints.txt
+├── docs
+│   ├── .guardrails-inherit
+│   ├── AGENT-CORE.md
+│   ├── AGENTS.md
+│   ├── AUDIT.md
+│   ├── DEVELOPER_ONBOARDING.md
+│   ├── EMBEDDED_ASSETS.md
+│   ├── MCP_INTEGRATION.md
+│   ├── MCP_LANGCHAIN_OVERVIEW.md
+│   ├── ORCHESTRATOR_HARDENING_ROADMAP.md
+│   ├── REGISTRY_MERGE.md
+│   ├── SECURITY_CONTROLS.md
+│   ├── SYSTEM_EXECUTION_NARRATIVE.md
+│   ├── TOOLS.md
+│   ├── TOOL_INTEGRATION_QUICK_START.md
+│   ├── agents
+│   │   ├── AGENT_IO_CONTRACT.md
+│   │   ├── AGENT_IO_SUMMARY.md
+│   │   ├── AGENT_LIFECYCLE.md
+│   │   ├── IMPLEMENTATION_SUMMARY.md
+│   │   ├── STATE_OWNERSHIP.md
+│   │   └── architecture.md
+│   ├── appendix
+│   │   └── definitions.md
+│   ├── architecture
+│   │   ├── 000-overview.md
+│   │   ├── 010-agent-orchestration.md
+│   │   ├── FASTAPI_ROLE.md
+│   │   └── overview.md
+│   ├── branch_cleanup_plan.md
+│   ├── compute
+│   │   └── sandboxes.md
+│   ├── configuration
+│   │   ├── CONFIG_RESOLUTION.md
+│   │   ├── ENVIRONMENT_MODES.md
+│   │   └── QUICK_REFERENCE.md
+│   ├── deployment.md
+│   ├── dev
+│   │   └── adr
+│   ├── examples
+│   │   ├── ENTERPRISE_WORKFLOWS.md
+│   │   ├── cuga_as_mcp
+│   │   ├── cuga_with_runtime_tools
+│   │   ├── demo_apps
+│   │   ├── digital_sales_openapi
+│   │   ├── evaluation
+│   │   ├── huggingface
+│   │   └── langflow
+│   ├── flags.html
+│   ├── getting_started.md
+│   ├── image
+│   │   ├── CUGAr.png
+│   │   └── placeholder.txt
+│   ├── langflow.md
+│   ├── llm-dual-mode.md
+│   ├── local_stable_launch.md
+│   ├── mcp
+│   │   ├── registry.yaml
+│   │   └── tiers.md
+│   ├── memory
+│   │   └── README.md
+│   ├── observability
+│   │   ├── AGENT_INTEGRATION.md
+│   │   ├── ARCHITECTURE.md
+│   │   ├── DELIVERY_SUMMARY.md
+│   │   ├── DEPRECATION_NOTICE.md
+│   │   ├── IMPLEMENTATION_SUMMARY.md
+│   │   ├── INTEGRATION_CHECKLIST.md
+│   │   ├── OBSERVABILITY_GUIDE.md
+│   │   ├── OBSERVABILITY_SLOS.md
+│   │   ├── QUICK_REFERENCE.md
+│   │   ├── README.md
+│   │   ├── config.md
+│   │   └── tracing-evals.md
+│   ├── observability.md
+│   ├── orchestrator
+│   │   ├── EXECUTION_CONTEXT.md
+│   │   ├── FAILURE_MODES.md
+│   │   ├── ORCHESTRATOR_CONTRACT.md
+│   │   ├── PLANNING_AUTHORITY.md
+│   │   ├── README.md
+│   │   ├── RETRY_POLICY_INTEGRATION.md
+│   │   └── ROUTING_AUTHORITY.md
+│   ├── plugins.md
+│   ├── policies.md
+│   ├── sales_app.html
+│   ├── sandboxing.md
+│   ├── security
+│   │   ├── GOVERNANCE.md
+│   │   ├── GOVERNANCE_IMPLEMENTATION_SUMMARY.md
+│   │   ├── HTTP_SECRETS_HARDENING.md
+│   │   └── threat-model.md
+│   ├── security.md
+│   ├── testing
+│   │   ├── COVERAGE_MATRIX.md
+│   │   ├── FINAL_REPO_STATUS.md
+│   │   ├── MEMORY_COVERAGE_GAP_ANALYSIS.md
+│   │   ├── MEMORY_FORK_READY_SUMMARY.md
+│   │   ├── MEMORY_TESTING_PROGRESS.md
+│   │   ├── PHASE_2_COMPLETION_SUMMARY.md
+│   │   ├── QUICK_REFERENCE.md
+│   │   ├── SCENARIO_TESTING.md
+│   │   ├── TEST_COVERAGE_MAP.md
+│   │   └── red-team-checklist.md
+│   ├── tools
+│   │   ├── MODULAR_TOOL_INTEGRATION.md
+│   │   ├── TASK_8_COMPLETION.md
+│   │   ├── TOOL_CREATION_GUIDE.md
+│   │   └── examples
+│   ├── tools_registry.md
+│   ├── uiux.md
+│   └── watsonx.md
+├── examples
+│   ├── .guardrails-inherit
+│   ├── 01_list_files.md
+│   ├── 02_git_search.md
+│   ├── governance_integration.py
+│   ├── granite_function_calling.py
+│   ├── langflow_hybrid.json
+│   ├── multi_agent_dispatch.py
+│   ├── observability_example.py
+│   ├── openapi_autogen.py
+│   ├── plugins
+│   │   └── example_tool_plugin.py
+│   ├── rag_query.py
+│   └── run_langgraph_demo.py
+├── fastapi_testutils
+│   ├── __init__.py
+│   ├── responses.py
+│   └── testclient.py
+├── future-features.md
+├── mcp-foundation
+│   ├── HEALTHCHECKS.md
+│   ├── registry
+│   │   └── fragments
+│   └── scripts
+│       └── merge_registry.py
+├── mcp-music-agent
+│   └── logic
+│       └── README.md
+├── mcp-plumbing
+│   └── guidelines.md
+├── mcp-trading-agent
+│   └── logic
+│       └── README.md
+├── mcp-wordpress-agent
+│   └── logic
+│       ├── README.md
+│       └── approval_policy.md
+├── memory
+│   ├── README.md
+│   └── __init__.py
+├── mkdocs.yml
+├── mypy.ini
+├── observability
+│   ├── README.md
+│   └── grafana_dashboard.json
+├── ops
+│   ├── docker-compose.proposed.yaml
+│   ├── env
+│   │   └── orchestrator.env
+│   └── k8s
+│       ├── README.md
+│       ├── configmaps.yaml
+│       ├── mcp-services-deployment.yaml
+│       ├── namespace.yaml
+│       ├── orchestrator-deployment.yaml
+│       └── secrets.yaml
+├── policies
+│   ├── default_input.yaml
+│   ├── default_output.yaml
+│   └── default_tool.yaml
+├── pyproject.toml
+├── pytest.ini
+├── rag
+│   └── README.md
+├── registry.yaml
+├── roadmap
+│   └── integration-plan.md
+├── routing
+│   └── guards.yaml
+├── ruff.toml
+├── run_stability_tests.py
+├── sandbox
+│   ├── base.py
+│   ├── registry_based_runner.py
+│   └── subprocess_runner.py
+├── scripts
+│   ├── .guardrails-inherit
+│   ├── __init__.py
+│   ├── check_guardrails.sh
+│   ├── demo_deterministic_routing.py
+│   ├── guardrails_check.py
+│   ├── load_corpus.py
+│   ├── migrate_config.py
+│   └── verify_guardrails.py
+├── src
+│   ├── .guardrails-inherit
+│   ├── cuga
+│   │   ├── agent_cli.py
+│   │   ├── agents
+│   │   ├── backend
+│   │   ├── cli.py
+│   │   ├── compat
+│   │   ├── config
+│   │   ├── config.py
+│   │   ├── configurations
+│   │   ├── coordinator
+│   │   ├── evaluation
+│   │   ├── guards
+│   │   ├── langflow_components
+│   │   ├── llm
+│   │   ├── mcp
+│   │   ├── mcp_servers
+│   │   ├── mcp_v2
+│   │   ├── memory
+│   │   ├── modular
+│   │   ├── observability
+│   │   ├── observability_legacy.py
+│   │   ├── orchestrator
+│   │   ├── planner
+│   │   ├── plugins.py
+│   │   ├── providers
+│   │   ├── registry
+│   │   ├── sandbox
+│   │   ├── security
+│   │   ├── settings.toml
+│   │   ├── tools
+│   │   └── workers
+│   ├── frontend_workspaces
+│   │   ├── .gitignore
+│   │   ├── README.md
+│   │   ├── __init__.py
+│   │   ├── agentic_chat
+│   │   ├── extension
+│   │   ├── frontend
+│   │   ├── package.json
+│   │   ├── pnpm-lock.yaml
+│   │   ├── pnpm-workspace.yaml
+│   │   ├── runtime
+│   │   └── shared
+│   ├── mcp
+│   │   ├── __init__.py
+│   │   ├── loader.py
+│   │   ├── runner.py
+│   │   └── types.py
+│   ├── scripts
+│   │   ├── __init__.py
+│   │   ├── build_embedded.py
+│   │   ├── build_standalone.py
+│   │   ├── commands.py
+│   │   ├── create_e2b_template.py
+│   │   ├── draw_graph.py
+│   │   ├── embed_assets.py
+│   │   ├── graph_visualization
+│   │   ├── push-to-hf.sh
+│   │   ├── run_e2b_test.py
+│   │   ├── run_stability_tests.py
+│   │   ├── run_tests.sh
+│   │   └── test_e2b_ngrok.py
+│   └── system_tests
+│       ├── e2e
+│       ├── profiling
+│       └── unit
+├── tests
+│   ├── __init__.py
+│   ├── integration
+│   │   ├── __init__.py
+│   │   ├── test_agent_observability.py
+│   │   ├── test_memory_agent_integration_real.py
+│   │   └── test_ui_backend_alignment.py
+│   ├── observability
+│   │   └── test_observability.py
+│   ├── orchestrator
+│   │   └── test_planning.py
+│   ├── scenario
+│   │   ├── test_agent_composition.py
+│   │   └── test_stateful_agent.py
+│   ├── security
+│   │   ├── __init__.py
+│   │   ├── test_governance.py
+│   │   └── test_health_monitor.py
+│   ├── test_agent_contracts.py
+│   ├── test_agent_lifecycle.py
+│   ├── test_approval_gates.py
+│   ├── test_audit_trail.py
+│   ├── test_coordinator_orchestrator.py
+│   ├── test_coordinator_planning.py
+│   ├── test_coordinator_routing.py
+│   ├── test_failure_modes.py
+│   ├── test_orchestrator_integration.py
+│   ├── test_orchestrator_protocol.py
+│   ├── test_partial_results.py
+│   ├── test_routing_authority.py
+│   ├── test_worker_retry.py
+│   └── unit
+│       ├── config
+│       ├── security
+│       ├── test_agent_io_contract.py
+│       ├── test_agent_lifecycle.py
+│       ├── test_config_layer.py
+│       ├── test_config_precedence.py
+│       ├── test_core_memory_real.py
+│       ├── test_guardrails_policy.py
+│       ├── test_http_client.py
+│       ├── test_memory_rag.py
+│       ├── test_modular_memory_real.py
+│       ├── test_observability_integration.py
+│       ├── test_registry_sandboxing.py
+│       ├── test_safe_execution.py
+│       ├── test_tool_handlers.py
+│       └── test_tools_registry.py
+├── todo1.md
+├── tools
+│   └── README.md
+└── uv.lock
+
+117 directories, 320 files

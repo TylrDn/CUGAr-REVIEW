@@ -1,0 +1,36 @@
+--- a/README.md
++++ b/README.md
+@@ -10,6 +10,31 @@ CUGA is an open-source generalist agent for the enterprise.
+ ## Quick Start
+ 
+ ```bash
++# Install CUGA
+ pip install cuga
++
++# Run demo
+ cuga demo
+ ```
++
++**Security Note**: The demo uses safe code execution by default. For production deployments, review [SECURITY.md](SECURITY.md).
++
++## Configuration
++
++### Environment Variables
++
++| Variable | Required | Default | Description |
++|----------|----------|---------|-------------|
++| `CUGA_API_KEY` | Yes | - | LLM provider API key |
++| `CUGA_SANDBOX_MODE` | No | `safe_exec` | Sandbox: `safe_exec`, `e2b` |
++| `CUGA_LOG_LEVEL` | No | `INFO` | Logging level |
++
++See [Configuration Guide](docs/guides/CONFIGURATION.md) for details.
++
++## Architecture
++
++CUGA uses graph-based orchestration:
++- **Graph Orchestration**: LangGraph-based routing with policy enforcement
++- **Tool Registry**: Unified MCP and OpenAPI integration
++- **Safe Execution**: AST-based evaluation and sandboxed code execution
++- **Observability**: Prometheus metrics and structured logging
++
++See [ARCHITECTURE.md](ARCHITECTURE.md) for system design.

@@ -873,13 +873,13 @@ Modules: 25+ major
 Phase 1 (Done): Core agents (v0.1.0)
 Phase 2 (Done): LLM integrations (v0.2.0+)
 Phase 3 (Done): Web automation (v0.2.x)
-Phase 4 (Todo): Advanced orchestration?
-Phase 5 (Todo): Production hardening?
-Phase 6 (Todo): Comprehensive testing?
-Phase 7 (Todo): Enterprise security?
+Phase 4 (Roadmap): Advanced orchestration (future)
+Phase 5 (Roadmap): Production hardening (future)
+Phase 6 (Roadmap): Comprehensive testing (future)
+Phase 7 (Roadmap): Enterprise security (future)
 
-Timeline if done: 2-3 years
-Likelihood: Moderate (depends on priorities)
+Timeline if pursued: 2-3 years
+Likelihood: Moderate (depends on project priorities)
 ```
 
 ### Your Fork (Actual)

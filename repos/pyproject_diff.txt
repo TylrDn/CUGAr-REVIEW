@@ -1,0 +1,75 @@
+--- upstream/pyproject.toml	2026-01-13 21:41:13
++++ downstream/pyproject.toml	2026-01-13 21:41:04
+@@ -1,6 +1,6 @@
+ [project]
+ name = "cuga"
+-version = "0.2.7"
++version = "0.2.6"
+ description = "CUGA is an open-source generalist agent for the enterprise, supporting complex task execution on web and APIs, OpenAPI/MCP integrations, composable architecture, reasoning modes, and policy-aware features."
+ readme = "README.md"
+ license = "Apache-2.0"
+@@ -18,27 +18,33 @@
+     "uvicorn",
+     "fastapi[standard]",
+     "langfuse",
++    "hydra-core>=1.3.2",
+     "dynaconf",
+     "playwright==1.49.0",
+     "browsergym-core==0.13.0",
+     "python-dotenv",
++    "jsonschema>=4.0.0",
++    "litellm>=1.51.5",
+     "loguru",
++    "packaging>=23.2",
++    "pydantic>=2.9.0",
+     "mcp[cli]>=1.23.0",
+     "psutil>=7.0.0",
+     "typer>=0.15.3",
+     "fastmcp",
+     "langchain-mcp-adapters>=0.1.9",
+     "pyyaml>=6.0.3",
+-    "pymilvus[milvus-lite,model]>=2.6.4",
+-    "langchain-groq>=0.3.8",
++    "pymilvus>=2.6.4",
+     "tavily-python",
+-    "e2b-code-interpreter>=2.4.1",
+-    "torch>=2.9.1",
+-    "sentence-transformers>=5.1.2",
++    "agent-lifecycle-toolkit",
++    "tenacity>=8.2.0",
+ ]
+ 
+ [project.optional-dependencies]
+ evaluation = ["rapidfuzz"]
++vector-faiss = ["faiss-cpu>=1.7.4"]
++vector-chroma = ["chromadb>=0.5"]
++vector-qdrant = ["qdrant-client>=1.8"]
+ 
+ 
+ [project.urls]
+@@ -60,6 +66,7 @@
+ [tool.setuptools.package-data]
+ cuga = [
+     "configurations/**/*.toml",
++    "configurations/**/*.yaml",
+     "configurations/**/*.md",
+     "settings.toml",
+     "backend/**/*.jinja2",
+@@ -103,11 +110,17 @@
+     "rapidfuzz",
+     "pytest>=8.3.5",
+     "pytest-asyncio>=1.1.0",
++    "respx>=0.21.1",
+     "cugaviz",
++    "langchain-groq>=0.3.8",
+     "pre-commit>=4.3.0",
+     "questionary>=2.1.1",
+     "rich>=14.2.0",
++    "mypy>=1.13.0",
+ ]
++groq = [
++    "langchain-groq>=0.3.8",
++]
+ google-genai = [
+     "langchain-google-genai>=2.0.11",
+ ]

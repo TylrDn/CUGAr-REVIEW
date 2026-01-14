@@ -1,0 +1,107 @@
+.
+├── .cra
+│   └── .fileignore
+├── .dockerignore
+├── .env.example
+├── .gitattributes
+├── .github
+│   ├── ISSUE_TEMPLATE
+│   │   ├── bug_report.yml
+│   │   ├── config.yml
+│   │   ├── documentation-request.yml
+│   │   ├── feature_request.yml
+│   │   └── use_case.yml
+│   ├── PULL_REQUEST_TEMPLATE
+│   │   ├── bugfix.md
+│   │   ├── chore.md
+│   │   ├── docs.md
+│   │   └── feature.md
+│   └── workflows
+│       ├── release.yml
+│       ├── stability-tests.yml
+│       └── tests.yml
+├── .gitignore
+├── .pre-commit-config.yaml
+├── .python-version
+├── .run
+│   ├── API Registry Appworld.run.xml
+│   ├── API Registry Demo.run.xml
+│   ├── App World Eval.run.xml
+│   └── Cuga Demo.run.xml
+├── .secrets.baseline
+├── .vscode
+│   ├── launch.json
+│   └── settings.json
+├── .whitesource
+├── CONTRIBUTING.md
+├── Dockerfile
+├── LICENSE
+├── README.md
+├── __init__.py
+├── docs
+│   ├── examples
+│   │   ├── cuga_as_mcp
+│   │   ├── cuga_with_runtime_tools
+│   │   ├── demo_apps
+│   │   ├── digital_sales_openapi
+│   │   ├── evaluation
+│   │   ├── huggingface
+│   │   └── langflow
+│   ├── flags.html
+│   ├── images
+│   │   ├── cuga-dark.png
+│   │   └── cuga-light.png
+│   ├── memory
+│   │   └── README.md
+│   └── sales_app.html
+├── pyproject.toml
+├── ruff.toml
+├── run_stability_tests.py
+├── src
+│   ├── cuga
+│   │   ├── __init__.py
+│   │   ├── backend
+│   │   ├── cli.py
+│   │   ├── config.py
+│   │   ├── configurations
+│   │   ├── evaluation
+│   │   ├── sdk.py
+│   │   ├── sdk_core
+│   │   └── settings.toml
+│   ├── frontend_workspaces
+│   │   ├── .gitignore
+│   │   ├── README.md
+│   │   ├── __init__.py
+│   │   ├── agentic_chat
+│   │   ├── extension
+│   │   ├── frontend
+│   │   ├── package.json
+│   │   ├── pnpm-lock.yaml
+│   │   ├── pnpm-workspace.yaml
+│   │   ├── runtime
+│   │   └── shared
+│   ├── scripts
+│   │   ├── __init__.py
+│   │   ├── build_embedded.py
+│   │   ├── build_standalone.py
+│   │   ├── commands.py
+│   │   ├── create_e2b_template.py
+│   │   ├── draw_graph.py
+│   │   ├── embed_assets.py
+│   │   ├── graph_visualization
+│   │   ├── push-to-hf.sh
+│   │   ├── run_e2b_test.py
+│   │   ├── run_tests.sh
+│   │   └── test_e2b_ngrok.py
+│   └── system_tests
+│       ├── e2e
+│       ├── profiling
+│       └── unit
+├── tests
+│   ├── test_variables_manager_langgraph.py
+│   ├── test_variables_manager_with_state.py
+│   └── unit
+│       └── test_plan_controller_prompt.py
+└── uv.lock
+
+39 directories, 66 files

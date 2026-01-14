@@ -1,0 +1,94 @@
+--- a/SECURITY.md
++++ b/SECURITY.md
+@@ -0,0 +1,89 @@
++# Security Policy
++
++## Supported Versions
++
++We provide security updates for the following versions:
++
++| Version | Supported          |
++| ------- | ------------------ |
++| 0.2.x   | :white_check_mark: |
++| < 0.2   | :x:                |
++
++## Reporting a Vulnerability
++
++**Do not open public issues for security vulnerabilities.**
++
++### How to Report
++
++**Email**: security@cuga-project.org  
++**GitHub**: Use [Security Advisories](https://github.com/cuga-project/cuga-agent/security/advisories/new)
++
++### What to Include
++
++1. **Vulnerability description**: Clear explanation of the issue
++2. **Steps to reproduce**: Minimal reproducible example
++3. **Affected versions**: Which versions are vulnerable
++4. **Suggested fix**: If you have one (optional)
++5. **Your contact info**: For follow-up questions
++
++## Response Timeline
++
++| Phase | Timeline |
++|-------|----------|
++| Acknowledgment | 48 hours |
++| Triage and assessment | 5 business days |
++| Fix development | Depends on severity |
++| Coordinated disclosure | After fix release |
++
++## Severity Levels
++
++| Severity | Response Time | Example |
++|----------|---------------|---------|
++| Critical | 24-48 hours | RCE, arbitrary code execution, authentication bypass |
++| High | 5-7 days | Privilege escalation, data exposure |
++| Medium | 2-4 weeks | DoS, information disclosure |
++| Low | Next release | Minor information leakage |
++
++## Security Features
++
++### Safe Code Execution
++
++CUGA eliminates unsafe `eval()` and `exec()` calls:
++- **safe_eval.py**: AST-based expression evaluator for arithmetic and math functions
++- **safe_exec.py**: Sandboxed code executor with import allowlisting and timeout enforcement
++
++See [Safe Execution Guide](docs/security/SAFE_EXECUTION.md) for details.
++
++### Policy Enforcement
++
++- **Guardrails**: HITL approval for write/delete/financial operations
++- **Rate limiting**: Configurable limits per tenant and tool
++- **Capability maps**: Role-based tool access control
++
++See [Security Controls](docs/security/SECURITY_CONTROLS.md) for details.
++
++### Secret Management
++
++- **No secrets in logs**: Sensitive data is redacted
++- **No secrets in metrics**: Only metadata exposed
++- **Environment variables**: Secrets passed via env vars or secret managers
++- **Pre-commit hooks**: Detect accidentally committed secrets
++- **CI scanning**: GitHub Actions workflow scans for secrets
++
++## Security Updates
++
++Subscribe to security advisories:
++- GitHub: Watch repository → Custom → Security alerts
++- Email: security-announce@cuga-project.org (mailing list)
++
++## Recognition
++
++We credit security researchers in:
++- CHANGELOG.md
++- Security advisory
++- GitHub Security Hall of Fame
++
++## Public Disclosure
++
++We coordinate public disclosure after:
++1. Fix is developed, tested, and released
++2. Users have had 7-14 days to upgrade
++3. Agreement with reporter on disclosure timeline
